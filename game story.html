@@ -6,9 +6,16 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Story of Bloodshot</title>
         <link rel = "stylesheet" href = "style.css">
+        <script type = "module" src = "./info-block.js"></script>
     </head>
     <body>
-        <h1>Story of Bloodshot</h1>
+        <info-block>
+            <span slot = "title"> New Custom Title </span>
+            <img slot="image" src="images/any.jpg" alt="a different photo">
+            <span slot = "image_description"> custom image description</span>
+            <span slot = "text"> custom cool text and stuff</span>
+        </info-block>
+        <!--
         <p>
             Bloodshot, as with all games, started with an idea.
         </p>
@@ -31,5 +38,6 @@
             Based on this idea I came up with the concept for Bloodshot, where the player character is a killer ai robot developed by the villains of the story to destroy the enemy red aliens <br>
             My idea is that the player's progression through the story will gradualy reveal that the villains are the blue aliens, who created the robot that the player controls.
         </p>
+        -->
     </body>
 </html>
