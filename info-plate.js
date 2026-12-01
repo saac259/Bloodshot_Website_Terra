@@ -1,0 +1,1 @@
+//plate with an image on the left and a title, info and a linked button on the right

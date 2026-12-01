@@ -1,0 +1,1 @@
+//block containing a title, an image, an annotation and a paragraph
