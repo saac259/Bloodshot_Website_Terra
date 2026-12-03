@@ -6,23 +6,17 @@
     font-display: swap;
 }
 
-
-
-p {
-    font-family: "BodyFont", Arial, sans-serif;
-    color:#000000;
-    font-size: medium;
-    font-weight: 400;
-    font-style: normal;
-}
-
-.container {
+.div-container {
     display: flex;
     align-items: flex-start;
     gap: 20px;
+    background-color: cornflowerblue;
+    border: #000000;
+    max-width: 1200px;
+    height: auto;
 }
 
-.container img,
+.div-container img,
 ::slotted(img[slot="image"]) {
     max-width: 250px;
     height: auto;
@@ -30,6 +24,31 @@ p {
 }
 
 .text {
+    display: flex;
+    flex-direction: column;
+}
+
+.small-text {
+    font-size: small;
+}
+
+.block {
+    font-family: "BodyFont", Arial, sans-serif;
+    color:#000000;
+    font-size: medium;
+    font-weight: 400;
+    font-style: normal;
+    background-color: cornflowerblue;
+    border: #000000;
+    max-width: 600px;
+    height: auto;
+}
+
+.container {
+    background-color: cornflowerblue;
+    border: #000000;
+    max-width: 1200px;
+    height: auto;
     display: flex;
     flex-direction: column;
 }

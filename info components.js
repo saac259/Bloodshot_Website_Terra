@@ -1,0 +1,58 @@
+class InfoBlock extends HTMLElement {
+    constructor() {
+        super();
+        this.attachShadow({mode: "open"})
+        this.shadowRoot.innerHTML = `
+            <link rel = "stylesheet" href = "style.css">
+            <div class = "container">
+                <h1> <slot name = "title"> title </slot> </h1>
+                <slot name = "image">
+                    <img src="images/hidden_in_the_shadows.jpg" alt="placeholder image">
+                </slot>
+                <p class = "small-text">
+                    <slot name = "image_description"> image description </slot>
+                </p>
+                <p>
+                    <slot name = "text"> default text </slot>
+                </p>
+            </div>
+        `
+    }
+}
+
+class InfoPlate extends HTMLElement {
+    constructor() {
+        super();
+        this.attachShadow({mode: "open"})
+        this.shadowRoot.innerHTML = `
+            <link rel = "stylesheet" href = "style.css">
+            <div class = "div-container">
+                <slot name = "image">
+                    <img src="images/hidden_in_the_shadows.jpg" alt="placeholder image">
+                </slot>
+                <div class = "text">
+                <h2> <slot name = "heading"> placeholder heading </slot> </h2>
+                <p> <slot name = "text"> placeholder text </slot> </p>
+                <slot name = "link"> <a href = "null.html">Null</a> </slot>
+                </div>
+            </div>
+        `
+    }
+}
+
+class NormalBlock extends HTMLElement {
+    constructor() {
+        super();
+        this.attachShadow({mode: "open"})
+        this.shadowRoot.innerHTML = `
+            <link rel = "stylesheet" href = "style.css">
+            <p class = "block">
+                <slot name = "text"> placeholder text </slot>
+            </p>
+        `        
+    }
+}
+
+customElements.define("info-block", InfoBlock)
+customElements.define("info-plate", InfoPlate)
+customElements.define("normal-block", NormalBlock)
