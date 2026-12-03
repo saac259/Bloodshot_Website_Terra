@@ -6,7 +6,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Bloodshot Website</title>
         <link rel = "stylesheet" href = "style.css">
-        <script type = "module" src = "./info components.js"></script>
+        <script type = "module" src = "info components.js"></script>
     </head>
     <body>
         <h1> The Bloodshot Website </h1>
@@ -38,5 +38,11 @@
                 <a slot = "link" href = "about.html">Go to About me</a>
             </info-plate>
         </nav>
+        <info-block>
+            <span slot = "title">test</span>
+            <img slot="image" src="images/hidden_in_the_shadows.jpg" alt="photo">
+            <span slot = "image_description">test</span>
+            <span slot = "text">testing testing</span>
+        </info-block>
     </body>
 </html>

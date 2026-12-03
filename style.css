@@ -6,6 +6,10 @@
     font-display: swap;
 }
 
+body {
+    background-color: lightblue;
+}
+
 .div-container {
     font-family: "BodyFont", Arial, sans-serif;
     display: flex;
@@ -32,6 +36,7 @@
 }
 
 .small-text {
+    font-family: "BodyFont", Arial, sans-serif;
     font-size: small;
 }
 

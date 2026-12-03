@@ -3,7 +3,7 @@ class InfoBlock extends HTMLElement {
         super();
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
-            <link rel = "stylesheet" href = "style.css">
+            <link rel = "stylesheet" href = "/style.css">
             <div class = "container">
                 <h1> <slot name = "title"> title </slot> </h1>
                 <slot name = "image">
@@ -36,6 +36,7 @@ class InfoPlate extends HTMLElement {
                 <slot name = "link"> <a href = "null.html">Null</a> </slot>
                 </div>
             </div>
+            <br>
         `
     }
 }
