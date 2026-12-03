@@ -16,6 +16,7 @@ class InfoBlock extends HTMLElement {
                     <slot name = "text"> default text </slot>
                 </p>
             </div>
+            <br>
         `
     }
 }
@@ -25,7 +26,7 @@ class InfoPlate extends HTMLElement {
         super();
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
-            <link rel = "stylesheet" href = "style.css">
+            <link rel = "stylesheet" href = "/style.css">
             <div class = "div-container">
                 <slot name = "image">
                     <img src="images/hidden_in_the_shadows.jpg" alt="placeholder image">
