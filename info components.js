@@ -1,9 +1,11 @@
+const cssUrl = new URL("./style.css", import.meta.url).href;
+
 class InfoBlock extends HTMLElement {
     constructor() {
         super();
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
-            <link rel = "stylesheet" href = "style.css">
+            <link rel = "stylesheet" href = "${cssUrl}">
             <br>
             <div class = "container">
                 <h1> <slot name = "title"> title </slot> </h1>
@@ -27,7 +29,7 @@ class InfoPlate extends HTMLElement {
         super();
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
-            <link rel = "stylesheet" href = "style.css">
+            <link rel = "stylesheet" href = "${cssUrl}">
             <div class = "div-container">
                 <slot name = "image">
                     <img src="images/hidden_in_the_shadows.jpg" alt="placeholder image">
@@ -48,7 +50,7 @@ class NormalBlock extends HTMLElement {
         super();
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
-            <link rel = "stylesheet" href = "style.css">
+            <link rel = "stylesheet" href = "${cssUrl}">
             <p class = "block">
                 <slot name = "text"> placeholder text </slot>
             </p>
@@ -61,7 +63,7 @@ class NormalBlock extends HTMLElement {
         super();
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
-            <link rel = "stylesheet" href = "style.css">
+            <link rel = "stylesheet" href = "${cssUrl}">
             <div class = "navbar">
                 <a href = "/index.html"> Home Page </a>
                 <a href = "/game story.html"> Story of Bloodshot </a>
