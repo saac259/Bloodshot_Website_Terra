@@ -1,4 +1,5 @@
 const cssUrl = new URL("./style.css", import.meta.url).href;
+const rootPath = (path) => new URL(path, import.meta.url).href;
 
 class InfoBlock extends HTMLElement {
     constructor() {
@@ -65,10 +66,10 @@ class NormalBlock extends HTMLElement {
         this.shadowRoot.innerHTML = `
             <link rel = "stylesheet" href = "${cssUrl}">
             <div class = "navbar">
-                <a href = "/index.html"> Home Page </a>
-                <a href = "/game story.html"> Story of Bloodshot </a>
-                <a href = "/inspirations.html"> Inspirations </a>
-                <a href = "/about.html"> About me </a>
+                <a href = "${rootPath('./index.html')}"> Home Page </a>
+                <a href = "${rootPath('./game story.html')}"> Story of Bloodshot </a>
+                <a href = "${rootPath('./inspirations.html')}"> Inspirations </a>
+                <a href = "${rootPath('./about.html')}"> About me </a>
             </div>
         `
     }
