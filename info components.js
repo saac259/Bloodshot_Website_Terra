@@ -1,4 +1,5 @@
 const cssUrl = new URL("./style.css", import.meta.url).href;
+const darkmodeUrl = new URL("./darkmode.js", import.meta.url).href;
 const rootPath = (path) => new URL(path, import.meta.url).href;
 
 class InfoBlock extends HTMLElement {
@@ -58,18 +59,20 @@ class NormalBlock extends HTMLElement {
         `        
     }
 }
-
- class NavBar extends HTMLElement {
+  
+class NavBar extends HTMLElement {
     constructor() {
         super();
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
             <link rel = "stylesheet" href = "${cssUrl}">
+            <script type = "module" src = "${darkmodeUrl}"></script>
             <div class = "navbar">
                 <a href = "${rootPath('./index.html')}"> Home Page </a>
                 <a href = "${rootPath('./game story.html')}"> Story of Bloodshot </a>
                 <a href = "${rootPath('./inspirations.html')}"> Inspirations </a>
                 <a href = "${rootPath('./about.html')}"> About me </a>
+                <toggle-switch></toggle-switch>
             </div>
         `
     }

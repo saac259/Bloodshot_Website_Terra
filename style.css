@@ -3,11 +3,27 @@
 }
 
 @font-face {
-    font-family: BodyFont;
-    src: url("./fonts/Slabo13px-Regular.woff2") format(".woff2");
+    font-family: "BodyFont";
+    src: url("fonts/Slabo13px-Regular.woff2") format("woff2");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
+}
+
+:root {
+    color-scheme: light;
+    --bg-colour: lightblue;
+    --container-colour: cornflowerblue;
+    --button-colour: cyan;
+    --text-colour: rgb(0, 0, 0);
+}
+
+html.darkmode {
+    color-scheme: dark;
+    --bg-colour: rgb(28, 73, 88);
+    --container-colour: rgb(25, 55, 112);
+    --button-colour: rgb(25, 119, 119);
+    --text-colour: white;
 }
 
 html, body {
@@ -18,7 +34,7 @@ html, body {
 }
 
 body {
-    background-color: lightblue;
+    background-color: var(--bg-colour);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -29,7 +45,7 @@ body {
     display: flex;
     align-items: flex-start;
     gap: 20px;
-    background-color: cornflowerblue;
+    background-color: var(--container-colour);
     width: 1200px;
     height: auto;
     border: 4px solid black;
@@ -46,22 +62,24 @@ body {
 }
 
 .text {
+    color: var(--text-colour);
     display: flex;
     flex-direction: column;
 }
 
 .small-text {
+    color: var(--text-colour);
     font-family: "BodyFont", Arial, sans-serif;
     font-size: small;
 }
 
 .block {
     font-family: "BodyFont", Arial, sans-serif;
-    color:#000000;
+    color: var(--text-colour);
     font-size: medium;
     font-weight: 400;
     font-style: normal;
-    background-color: cornflowerblue;
+    background-color: var(--container-colour);
     width: 1200px;
     height: auto;
     border: 4px solid black;
@@ -71,8 +89,8 @@ body {
 
 .container {
     font-family: "BodyFont", Arial, sans-serif;
-    background-color: cornflowerblue;
-    border: #000000;
+    background-color: var(--container-colour);
+    color: var(--text-colour);
     width: 1200px;
     height: auto;
     display: flex;
@@ -95,7 +113,7 @@ body {
     display: flex;
     align-items: flex-start;
     gap: 20px;
-    background-color: cornflowerblue;
+    background-color: var(--container-colour);
     width: 1200px;
     height: auto;
     border: 4px solid black;
@@ -104,16 +122,28 @@ body {
 }
 
 a {
+    color: var(--text-colour);
     text-align: center;
-    background-color: cyan;
+    background-color: var(--button-colour);
     border: 4px solid black;
     padding: 6px;
     border-radius: 10px;
     max-width: fit-content;
-    color: inherit;
     text-decoration: none;
 }
 
 a:hover {
-    background-color: rgb(0, 195, 255);
+    background-color: var(--button-colour);
+    color: var(--text-colour);
+}
+
+.switch-button {
+    text-align: center;
+    background-color: var(--button-colour);
+    border: 4px solid black;
+    padding: 6px;
+    border-radius: 10px;
+    max-width: fit-content;
+    color: var(--text-colour);
+    text-decoration: none;
 }
