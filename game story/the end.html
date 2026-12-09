@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The End</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">The End</span>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "image_description">The crystal crushing factory</span>
+            <span slot = "text">
+                Reminder that this is the planned story of the game, and most of it isn't implemented yet. <br>
+                You break out of the limited section of the labratory that you have been restricted to the whole time, and move through the endless rooms of the lab. <br>
+                Soon, you start encountering blue alien scientists and soldiers, who attempt to overpower you and break you into pieces. <br>
+                On you way to the head scientist, you find a factory where dead blue alien soldiers are brought in and crushed to create fuel, and realise you've been running on the soul crystals of red, blue and green aliens this whole time. <br>
+                Then, you finally find the head scientist. He gives a speech, lamenting that the war is practically over and that his position of power is technically temporary. <br>
+                It becomes apparent that he is insane after he rationalises that killing you will bring all his power and happiness back and decides to attack you with all his power. <br>
+                He has many items and soul crystals, which he consumes during the fight, mutating his own body for the sake of destroying you. His final act is activating a device to violently rip out the soul crystals of everyone under his power so he can use them to buff himself. <br>
+                When you finally defeat him, it seems you have absorbed the soul crystals of all the aliens, and the game ends with you tearing your own crystal holding device apart so all the crystals can fly away, fall down and regrow into the aliens you killed someday. <br>
+                A final cutscene shows the captain, engineer and historian, who all escaped the labratory just before the kill switch, watching the beautiful spectacle of the soul crystals floating into the air and landing gently down.
+            </span>
+        </info-block>
+    </body>
+</html>

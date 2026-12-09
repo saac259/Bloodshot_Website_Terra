@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tutorial</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">The tutorial</span>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "image_description">An image of the tutorial section in Bloodshot</span>
+            <span slot = "text">
+                Reminder that this is the planned story of the game, and most of it isn't implemented yet. <br>
+                The tutorial is intended to do two things. The first is that it teaches you how to play the game, informing the player of mechanics and controls. <br>
+                The other thing it does is feed you a false narrative. The blue scientists, your creators, say to you what they want you to know. <br>
+                As such, they give you a brief description of the red aliens as brutish, evil enemies that need to be defeated in combat to ensure the peoples' safety. <br>
+                They also give you no explaination of what the crystals fuelling you are, just saying that attacking enemies gets you fuel.
+            </span>
+        </info-block>
+    </body>
+</html>

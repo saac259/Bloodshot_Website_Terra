@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Valley</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">The Valley</span>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "image_description">The cutscene of Caedis-4, the robot, entering the Valley</span>
+            <span slot = "text">
+                Reminder that this is the planned story of the game, and most of it isn't implemented yet. <br>
+                When you enter the second area of the game, it is clear that this area is full of life. There are crystalline vines, flowers, animals and more. <br>
+                The enemies you encounter are animals that are far stronger than their counterparts in the Ruins, and also green aliens, who use the environment as their weapon. <br>
+                Those green aliens appear to have their own houses, and some enemy rooms contain tiles and walls from them. There are npcs who you can't reach with your sword that chastise and berate you. <br>
+                You find more items of interest as you move through the third and fourth chapters, and the historian is starting to get some sense of what happened. <br>
+                She has figured out that the war between the red and blue aliens was declared by the red aliens, but the blue aliens had done something to incite the violence. <br>
+                Meanwhile, the engineer has gotten bored and started helping her and the captain leaves to investigate the mystery of where the soldiers' bodies were. <br>
+                The bosses, both green aliens, have a very hostile view towards you for very different reasons, but their dialogue plants some seeds of doubt in you.
+            </span>
+        </info-block>
+    </body>
+</html>

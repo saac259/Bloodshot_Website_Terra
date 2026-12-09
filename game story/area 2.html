@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The City</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">The City</span>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "image_description">The cutscene of the alarms being sounded</span>
+            <span slot = "text">
+                Reminder that this is the planned story of the game, and most of it isn't implemented yet. <br>
+                By the time you enter the fifth chapter, you are starting to doubt the facts that the blue scientists have given you, but you press on. <br>
+                The captain has returned, and he has been told that the bodies were placed in a far off area for their soul crystals to hopefully one day regrow. <br>
+                Meanwhile, the historian and the engineer have figured out that the red aliens declared war specifically after finding out something the blue aliens did. <br>
+                The historian disappears after the completion of the fifth chapter, and the engineer is distraught. The captain starts to have some doubt, but pushes it away and give you your next mission. <br>
+                After the completion of chapter six, where you defeat the king of the red aliens, you begin hearing the voices of the soul crystals you've absorbed. <br>
+                When the engineer and captain ready you for the last upgrade with the absorption of the red king's soul crystal, blue alien soldiers burst into the room and knock them out, before deactivating you. <br>
+                You wake up, the pieces of you put together by an intern who used to work with the engineer and captain. <br>
+                She quickly tells you everything that has happened since the defeat of the red king and gives you a completed record of the world's history, given to her by the historian, who has escaped the blue alien jail. <br>
+                You then rush to confront the head scientist of the blue aliens.
+            </span>
+        </info-block>
+    </body>
+</html>

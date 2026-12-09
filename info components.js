@@ -70,6 +70,8 @@ class NavBar extends HTMLElement {
                 <a href = "${rootPath('./index.html')}"> Home Page </a>
                 <a href = "${rootPath('./progression.html')}"> Development </a>
                 <a href = "${rootPath('./inspirations.html')}"> Inspirations </a>
+                <a href = "${rootPath('./game story.html')}"> Story </a>
+                <a href = "${rootPath('./characters.html')}"> Characters </a>
                 <a href = "${rootPath('./about.html')}"> About me </a>
                 <toggle-switch></toggle-switch>
             </div>
