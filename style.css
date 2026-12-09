@@ -20,10 +20,10 @@
 
 html.darkmode {
     color-scheme: dark;
-    --bg-colour: rgb(28, 73, 88);
-    --container-colour: rgb(25, 55, 112);
-    --button-colour: rgb(25, 119, 119);
-    --text-colour: white;
+    --bg-colour: rgb(3, 12, 88);
+    --container-colour: rgb(0, 27, 73);
+    --button-colour: rgb(25, 58, 119);
+    --text-colour: rgb(205, 220, 241);
 }
 
 html, body {

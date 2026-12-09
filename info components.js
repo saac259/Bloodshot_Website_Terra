@@ -66,10 +66,9 @@ class NavBar extends HTMLElement {
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
             <link rel = "stylesheet" href = "${cssUrl}">
-            <script type = "module" src = "${darkmodeUrl}"></script>
             <div class = "navbar">
                 <a href = "${rootPath('./index.html')}"> Home Page </a>
-                <a href = "${rootPath('./game story.html')}"> Story of Bloodshot </a>
+                <a href = "${rootPath('./progression.html')}"> Development </a>
                 <a href = "${rootPath('./inspirations.html')}"> Inspirations </a>
                 <a href = "${rootPath('./about.html')}"> About me </a>
                 <toggle-switch></toggle-switch>

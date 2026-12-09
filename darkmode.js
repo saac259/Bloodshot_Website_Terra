@@ -7,7 +7,7 @@ class ToggleSwitch extends HTMLElement {
         this.shadowRoot.innerHTML = `
             <link rel = "stylesheet" href = "${cssUrl}">
             <button class = "switch-button" id = "theme-switch">
-                test please work
+                Light Mode
             </button>
         `
     }
@@ -16,14 +16,17 @@ class ToggleSwitch extends HTMLElement {
         this.lightSwitch = this.shadowRoot.getElementById("theme-switch")
 
         if(localStorage.getItem("darkmode") === "active") {
+            this.lightSwitch.textContent = "Dark Mode"
             this.enableDarkmode()
         }
 
         this.lightSwitch.addEventListener("click", () => {
             const darkmode = localStorage.getItem("darkmode")
             if (darkmode !== "active") {
+                this.lightSwitch.textContent = "Dark Mode"
                 this.enableDarkmode()
             } else {
+                this.lightSwitch.textContent = "Light Mode"
                 this.disableDarkmode()
             }
         })
