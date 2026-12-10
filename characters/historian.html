@@ -1,1 +1,33 @@
 <!--a quiet bystander who is trying to piece the story together by herself, disappears before the finale-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Historian</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">The Historian</span>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "image_description">Concept art of the Historian</span>
+            <span slot = "text">
+                Reminder that this is a planned character of the game, and none of her story is implemented yet. <br>
+                The historian is a quiet character who spends her time organising and inspecting artifacts that you find out in the combat areas. <br>
+                She was assigned to the combat unit because of an old tradition that people who know the past need to be present to guide the people who are creating the future. <br>
+                However, the prolonged combat has broken down the traditions of the blue aliens and she knows her position is highly vulnerable to replacement. <br>
+                She has basically no information about the history of the world, as she has been fed the same info as you. When she pieces the story together between the fifth and sixth chapter, she disappears. <br>
+                Imprisoned, she hands a copy of the completed history records to a trusted intern and later escapes with the engineer and captain, living through the ending of the game.
+            </span>
+        </info-block>
+    </body>
+</html>

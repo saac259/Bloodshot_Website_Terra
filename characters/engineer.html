@@ -1,1 +1,32 @@
 <!--the engineer who fixes you up and makes tools for you-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Engineer</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">The Engineer</span>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "image_description">The engineer's shop menu</span>
+            <span slot = "text">
+                Reminder that this is a partially added character of the game, and most of his story isn't implemented yet. <br>
+                The engineer is a hardworking guy who spends all his time fixing you and creating tools for you to use. <br>
+                Throughout the game, you get soul crystals from bosses you defeat and the engineer can use them to upgrade you. You gain buffs like special abilities and attacks. <br>
+                Between the third and fourth chapter, he begins to help the historian with organising and analysing items of interest with technology he develops. <br>
+                He eventually gets captured by blue alien soldiers while giving you the final upgrade and then escapes with the other 2 npcs to witness the finale of the story.
+            </span>
+        </info-block>
+    </body>
+</html>

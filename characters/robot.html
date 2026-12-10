@@ -1,1 +1,34 @@
 <!--the robot you play as, called Caedis-4-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Robot</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">The Robot</span>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "image_description">Concept art of Caedis-4, the robot you play as</span>
+            <span slot = "text">
+                I've made the player character, however I haven't implemented the features I wanted or my own art. <br>
+                The name of this robot has 2 origins. Caedis is the genitive singular form of caedes, a latin word meaning slaughter. <br>
+                The number 4 is linked to death, in the Chinese languages, Japanese, Korean and Vietnamese, so I combined those 2 for a robot that brings death. <br>
+                My plan for the robot is that it will have powerful attacks and crystal related abilities, like a dash, charge attack, range attack, etc. <br>
+                I'm currently debating between making the robot float off the ground and have floating limbs, or have connected limbs. I also intend on the robot having no distict eyes, to make it visually different from the aliens. <br>
+                Throughout the game, you gain many boss soul crystals and absorbs them to gain new powerful abilities. By the end of the story, you hold almost all alien soul crystals inside you. <br>
+                The finale of the story concludes with you letting go of all the soul crystals and sacrifice yourself to give all the aliens a second chance at life.
+            </span>
+        </info-block>
+    </body>
+</html>
