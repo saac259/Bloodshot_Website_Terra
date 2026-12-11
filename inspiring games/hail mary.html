@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hail Mary</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">Project: Hail Mary (the book and the movie)</span>
+            <img slot="image" src="../images/sparing a monster.jpg" alt="photo">
+            <span slot = "image_description">In my opinion, the most beautiful scene in Project: Hail Mary</span>
+            <span slot = "text">
+                One of my friends gifted me Project: Hail Mary (the book) and I really enjoyed it. The fictional science in this sci fi book is incredibly realistic and believable, and the internal struggles of Dr Grace, the main character, are very relatable. <br>
+                This book really motivated me to continue on with planning my story to be set on a planet with crystal aliens, and also made me consider the realism of the technology in my game. (it isn't very realistic at all but oh well) <br>
+                This same friend recommended that I watch the Project: Hail Mary movie and I was blown away by the same story again. The film was adapted excellently, managing to fit a majority of the book's info and story within a tight time window. <br>
+                Because of the beautiful scene from the movie shown above, I plan to animate and add cutscenes to the starts of the chapters in my game. (good luck to me)
+            </span>
+        </info-block>
+        <info-plate>
+            <img slot="image" src="../images/blood is fuel.jpg" alt="photo">
+            <span slot = "heading"> My Inspirations </span>
+            <span slot = "text">Check the other things that inspired me!</span>
+            <a slot = "link" href = "../inspirations.html">Return to Inspirations</a>
+        </info-plate>
+    </body>
+</html>

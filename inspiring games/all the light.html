@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>All the light</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">All the light we cannot see</span>
+            <img slot="image" src="../images/sparing a monster.jpg" alt="photo">
+            <span slot = "image_description">Best quote from the book</span>
+            <span slot = "text">
+                This book was an assigned reading book in school, and I loved it. It is great story about curiosity, technology, war, desperation, morals and the ultimate fight for justice and peace. <br>
+                The ending was very heart wrenching and I was inspired by this book to make the playable character in my game a soldier who didn't fully recognise that they were fighting on an evil side until the end of the story. <br>
+                My planned finale to the game's narrative involves Caedis-4, the robot you play as, to sacrifice themselves for the aliens they care most about, mirroring the male main character from the book called Werner. <br>
+                Also, I want the quote above to be one of the first things a player sees when opening the game, because it forshadows everything that happens in the story incredibly well.
+            </span>
+        </info-block>
+        <info-plate>
+            <img slot="image" src="../images/blood is fuel.jpg" alt="photo">
+            <span slot = "heading"> My Inspirations </span>
+            <span slot = "text">Check the other things that inspired me!</span>
+            <a slot = "link" href = "../inspirations.html">Return to Inspirations</a>
+        </info-plate>
+    </body>
+</html>
