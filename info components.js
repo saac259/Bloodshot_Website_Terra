@@ -1,5 +1,4 @@
 const cssUrl = new URL("./style.css", import.meta.url).href;
-const darkmodeUrl = new URL("./darkmode.js", import.meta.url).href;
 const rootPath = (path) => new URL(path, import.meta.url).href;
 
 class InfoBlock extends HTMLElement {
