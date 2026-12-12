@@ -96,7 +96,7 @@ class NavBarToggle extends HTMLElement {
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
             <link rel = "stylesheet" href = "${cssUrl}">
-            <button class = "switch-button" id = "navbar-toggle">
+            <button class = "navbar-toggle" id = "navbar-toggle">
                 Closed
             </button>
         `
