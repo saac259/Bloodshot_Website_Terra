@@ -65,19 +65,62 @@ class NavBar extends HTMLElement {
         this.attachShadow({mode: "open"})
         this.shadowRoot.innerHTML = `
             <link rel = "stylesheet" href = "${cssUrl}">
-            <div class = "navbar">
-                <a href = "${rootPath('./index.html')}"> Home Page </a>
-                <a href = "${rootPath('./progression.html')}"> Development </a>
-                <a href = "${rootPath('./inspirations.html')}"> Inspirations </a>
-                <a href = "${rootPath('./game story.html')}"> Story </a>
-                <a href = "${rootPath('./characters.html')}"> Characters </a>
-                <a href = "${rootPath('./about.html')}"> About me </a>
-                <toggle-switch></toggle-switch>
+            <div class = "navbar" id = "navbar">
+                <div class = "content">
+                    <a href = "${rootPath('./index.html')}"> Home Page </a>
+                    <a href = "${rootPath('./progression.html')}"> Development </a>
+                    <a href = "${rootPath('./inspirations.html')}"> Inspirations </a>
+                    <a href = "${rootPath('./game story.html')}"> Story </a>
+                    <a href = "${rootPath('./characters.html')}"> Characters </a>
+                    <a href = "${rootPath('./about.html')}"> About me </a>
+                    <toggle-switch></toggle-switch>
+                </div>
+                <navbar-toggle></navbar-toggle>
             </div>
         `
     }
+
+    openAnimation() {
+        this.setAttribute("open", "")
+    }
+
+    closeAnimation() {
+        this.removeAttribute("open")
+    }
+    
  }
 
+class NavBarToggle extends HTMLElement {
+    constructor() {
+        super();
+        this.attachShadow({mode: "open"})
+        this.shadowRoot.innerHTML = `
+            <link rel = "stylesheet" href = "${cssUrl}">
+            <button class = "switch-button" id = "navbar-toggle">
+                Closed
+            </button>
+        `
+
+        this.toggleSwitch = this.shadowRoot.getElementById("navbar-toggle")
+        this.open = false
+        
+        this.toggleSwitch.addEventListener("click", () => {
+            const navBar = this.getRootNode().host
+
+            if (!this.open) {
+                this.toggleSwitch.textContent = "Open"
+                navBar.openAnimation()
+                this.open = true
+            } else {
+                this.toggleSwitch.textContent = "Closed"
+                navBar.closeAnimation()
+                this.open = false
+            }
+        })
+    }
+}
+
+customElements.define("navbar-toggle", NavBarToggle)
 customElements.define("nav-bar", NavBar)
 customElements.define("info-block", InfoBlock)
 customElements.define("info-plate", InfoPlate)

@@ -48,7 +48,7 @@ body {
 
 /* the container thingies (info plate, info block, normal block, navbar) */
 
-.div-container, .block, .container, .navbar {
+.div-container, .block, .container{
     font-family: "BodyFont", Arial, sans-serif;
     background-color: var(--container-colour);
     width: 1200px;
@@ -58,7 +58,16 @@ body {
     border-radius: 4px;
 }
 
-.div-container, .navbar {
+.content {
+    font-family: "BodyFont", Arial, sans-serif;
+    background-color: var(--container-colour);
+    width: 1200px;
+    border: 4px solid black;
+    padding: 6px;
+    border-radius: 4px;
+}
+
+.div-container, .content {
     display: flex;
     align-items: flex-start;
     gap: 20px;
@@ -134,3 +143,18 @@ a:hover {
     color: var(--text-colour);
     text-decoration: none;
 }
+
+.navbar {
+    display: grid;
+    grid-template-rows: 0fr auto;
+    transition: grid-template-rows 0.5s linear;
+}
+
+:host([open]) .navbar {
+    grid-template-rows: 1fr auto;
+}
+
+.content {
+    overflow: hidden;
+}
+
