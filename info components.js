@@ -98,7 +98,7 @@ class NavBarToggle extends HTMLElement {
         this.shadowRoot.innerHTML = `
             <link rel = "stylesheet" href = "${cssUrl}">
             <button class = "navbar-toggle" id = "navbar-toggle">
-                Closed
+                Open Navbar
             </button>
         `
 
@@ -109,11 +109,11 @@ class NavBarToggle extends HTMLElement {
             const navBar = this.getRootNode().host
 
             if (!this.open) {
-                this.toggleSwitch.textContent = "Open"
+                this.toggleSwitch.textContent = "Close Navbar"
                 navBar.openAnimation()
                 this.open = true
             } else {
-                this.toggleSwitch.textContent = "Closed"
+                this.toggleSwitch.textContent = "Open Navbar"
                 navBar.closeAnimation()
                 this.open = false
             }
