@@ -7,7 +7,7 @@ class ToggleSwitch extends HTMLElement {
         this.shadowRoot.innerHTML = `
             <link rel = "stylesheet" href = "${cssUrl}">
             <button class = "switch-button" id = "theme-switch">
-                Light Mode
+                Switch to Dark Mode
             </button>
         `
     }
