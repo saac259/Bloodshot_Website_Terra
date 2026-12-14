@@ -1,0 +1,40 @@
+<!-- chapter 7 boss, a crazed maniac clinging onto power -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Head Scientist</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">Head Scientist</span>
+            <img slot="image" src="../images/head_scientist_concept_art.png" alt="photo">
+            <span slot = "image_description">Concept art of the Head Scientist</span>
+            <span slot = "text">
+                Reminder that boss has not been implemented yet and this is a plan for what I will add. <br>
+                After you escape the room where blue alien soldiers broke you into pieces and are armed with the knowledge of what truly caused the war and the deaths, you fight through all the blue alien facilities before finding the Head Scientist's room. <br>
+                When you first enter, you see a sickly blue alien child strapped to a machine with no soul crystal in their body. The child dies upon being disconnected from the machine, and the Head Scientist appears from the shadows to scold you for causing the failure of his soul crystal transfer experiment. <br>
+                Sickened by his actions, you try to initiate the combat and he reacts quickly, striking you to the side with unnatural strength. He then reveals that he has been absorbing soul crystals to improve his health and that the war has allowed him an unlimited budget and control over the other blue scientists. <br>
+                He reasons that you, by killing all the red aliens, have left him without a war and have removed his supreme power. He decides that killing you will save his power, and he starts injecting himself with more soul crystals before starting the fight. <br>
+                The soul crystals horribly mutate his body, and his attacks involve growing crystals out of himself to attack you. In his final phase, he triggers a device that will draw every single soul crystal from any alien close enough straight to him, which powers and mutates him further. <br>
+                When defeating him, you absorb all the soul crystals that were in him and the ending of the game has you rip your own storage compartment apart so all the souls can leave, fall down and lie all over the planet, hopefully one day regrowing into new aliens who have a second chance.
+            </span>
+        </info-block>
+        <info-plate>
+            <img slot="image" src="../images/red_general_concept_art.png" alt="photo">
+            <span slot = "heading"> Bosses </span>
+            <span slot = "text"> Check out the other bosses in my game! </span>
+            <a slot = "link" href = "../bosses.html">Go to Bosses</a>
+        </info-plate>
+    </body>
+</html>

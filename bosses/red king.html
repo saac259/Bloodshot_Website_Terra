@@ -1,0 +1,39 @@
+<!-- chapter 6 boss, a wise leader with unnatural talent -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Red King</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">Red King</span>
+            <img slot="image" src="../images/red_king_concept_art.png" alt="photo">
+            <span slot = "image_description">Concept art of the Red Captain</span>
+            <span slot = "text">
+                Reminder that boss has not been implemented yet and this is a plan for what I will add. <br>
+                The Red King is the final boss of Chapter 6. He is the leader of the Red Tribe and holds his position due to his wisdom and skill in many areas. <br>
+                When you first meet, he offers peace but knows you will reject the offer, so he asks that you leave his people's soul crystals somewhere to hopefully regrow someday, before starting the fight. <br>
+                In combat, he is a mix of the previous bosses. He has an unnatural level of skill in summoning and controlling crystals, better than the Red General and the Green Tribe Leader. <br>
+                He summons many projectiles, shields himself and uses the technology that he has developed against you. I plan to make the player have to take risks to get in good damage against him, with very narrow windows for safe hits. <br>
+                Upon defeat, he asks you what your purpose will be without an enemy to fight against before you take his soul crystal.
+            </span>
+        </info-block>
+        <info-plate>
+            <img slot="image" src="../images/red_general_concept_art.png" alt="photo">
+            <span slot = "heading"> Bosses </span>
+            <span slot = "text"> Check out the other bosses in my game! </span>
+            <a slot = "link" href = "../bosses.html">Go to Bosses</a>
+        </info-plate>
+    </body>
+</html>

@@ -1,0 +1,41 @@
+<!-- chapter 4 boss, fueled by greed to save his clients -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Auctioneer</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">The Auctioneer</span>
+            <img slot="image" src="../images/auctioneer_concept_art.png" alt="photo">
+            <span slot = "image_description">Concept art of The Auctioneer</span>
+            <span slot = "text">
+                Reminder that boss has not been implemented yet and this is a plan for what I will add. <br>
+                The Auctioneer is the boss you duel in Chapter 4. He is a boss with a very unique motivation that I liked coming up with. <br>
+                The Valley is filled with his acoyltes, salesmen (Scrappy is one of them) who help him sell his wares to any and all customers, regardless of who they are, where they're from and what they plan to do. <br>
+                He is purely motivated by greed and does not care for anyone except his customers, who have been mysteriously missing because of you. <br>
+                In a rush to protect his empire of wealth, he proclaims that even he might have to play the hero, before starting the combat. <br>
+                He doesn't play fairly and abuses the unique and powerful technology he has aquired from trading with the vast sums of money he has, throwing all sorts of projectiles like flashbangs, smoke grenades, bombs that run towards you and crystal barriers that grow instantly from the ground. <br>
+                Utilising all these distractions, his primary attack is a backstab with his weapon of choice, his dagger. <br>
+                He fights till the end, and admits he probably could have spent his money better before you take his soul crystal out.
+            </span>
+        </info-block>
+        <info-plate>
+            <img slot="image" src="../images/red_general_concept_art.png" alt="photo">
+            <span slot = "heading"> Bosses </span>
+            <span slot = "text"> Check out the other bosses in my game! </span>
+            <a slot = "link" href = "../bosses.html">Go to Bosses</a>
+        </info-plate>
+    </body>
+</html>

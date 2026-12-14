@@ -6,15 +6,20 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Inspirations</title>
         <link rel = "stylesheet" href = "style.css">
-        <script type = "module" src = "info components.js"></script>
-
+        <script type = "module" src = "info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "darkmode.js" defer></script>
     </head>
     <body>
         <nav-bar></nav-bar>
         <h1> The Inspirations for Bloodshot </h1>
         <normal-block>
             <span slot = "text">
-                Several games inspired the creation and systems inside Bloodshot. Read about what games inspired me below:
+                Many pieces of media inspired the mechanics and story of Bloodshot. Read about them below:
             </span>
         </normal-block>
         <info-plate>
@@ -46,6 +51,18 @@
             <span slot = "heading"> Undertale </span>
             <span slot = "text">How Undertale inspired me</span>
             <a slot = "link" href = "inspiring games/undertale.html">Go to Undertale</a>
+        </info-plate>
+        <info-plate>
+            <img slot="image" src="images/all the light quote.jpg" alt="photo">
+            <span slot = "heading"> All the light we cannot see </span>
+            <span slot = "text">How All the light inspired me</span>
+            <a slot = "link" href = "inspiring games/all the light.html">Go to All the light</a>
+        </info-plate>
+        <info-plate>
+            <img slot="image" src="images/petrova line.png" alt="photo">
+            <span slot = "heading"> Project: Hail Mary </span>
+            <span slot = "text">How Hail Mary inspired me</span>
+            <a slot = "link" href = "inspiring games/hail mary.html">Go to Hail Mary</a>
         </info-plate>
     </body>
 </html>

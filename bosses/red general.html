@@ -1,0 +1,39 @@
+<!-- chapter 5 boss, a skilled warrior in a range of combat -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Red General</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">Red General</span>
+            <img slot="image" src="../images/red_general_concept_art.png" alt="photo">
+            <span slot = "image_description">Concept art of the Red General</span>
+            <span slot = "text">
+                Reminder that boss has not been implemented yet and this is a plan for what I will add. <br>
+                The Red Captain is the boss you fight in Chapter 5. She was a lowly red alien citizen until she discovered her talent in combat and quickly rose the ranks to command soldiers and plan attacks. <br>
+                She is incredibly skilled with all weapons, so I plan to have each of her attacks use a different crystal weapon that she summons.
+                The planned weapons so far are a sword, a dagger, a whip and a crossbow that she uses alongside her shield in her first phase. When she is below half health, she throws down her shield and summons a longsword, which she uses as her primary weapon in her second phase.
+                I plan to make her attacking style will be quick and elegant, a lot like Hornet from Hollow Knight: Silksong. <br>
+                When defeated, she is disappointed at failing her fellow people but congratulates you for besting her in combat before you take her soul crystal.
+            </span>
+        </info-block>
+        <info-plate>
+            <img slot="image" src="../images/red_general_concept_art.png" alt="photo">
+            <span slot = "heading"> Bosses </span>
+            <span slot = "text"> Check out the other bosses in my game! </span>
+            <a slot = "link" href = "../bosses.html">Go to Bosses</a>
+        </info-plate>
+    </body>
+</html>

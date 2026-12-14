@@ -1,0 +1,38 @@
+<!-- chapter 2 boss, a commander with a scout party -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Red Captain</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">Red Captain</span>
+            <img slot="image" src="../images/red_captain_concept_art.png" alt="photo">
+            <span slot = "image_description">Concept art of the Red Captain</span>
+            <span slot = "text">
+                Reminder that boss has not been implemented yet and this is a plan for what I will add. <br>
+                The Red Captain is the boss you meet in Chapter 2. He is the leader of a scouting party tasked with investigating the news of a powerful robot developed by the blue aliens. <br>
+                When you first meet him, he calls upon his soldiers to fight you alongside him, and they answer the call. He has much more health than them and fights against you very defensively, until you defeat all his soldiers. <br>
+                Then, he abandons his shield to attack you with full aggression. I plan on designing the attacks so that the player has to repeatedly time their dodges to safely get in hits. <br>
+                Upon defeat, he uses his last strength to notify his senior command that he has failed and to avenge him. 
+            </span>
+        </info-block>
+        <info-plate>
+            <img slot="image" src="../images/red_general_concept_art.png" alt="photo">
+            <span slot = "heading"> Bosses </span>
+            <span slot = "text"> Check out the other bosses in my game! </span>
+            <a slot = "link" href = "../bosses.html">Go to Bosses</a>
+        </info-plate>
+    </body>
+</html>
