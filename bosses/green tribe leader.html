@@ -1,0 +1,38 @@
+<!-- chapter 3 boss, a warrior fighting for peace -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Green Tribe Leader</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">Green Tribe Leader</span>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "image_description">Concept art of the Green Tribe Leader</span>
+            <span slot = "text">
+                Reminder that boss has not been implemented yet and this is a plan for what I will add. <br>
+                The Green Tribe Leader is the boss you fight in Chapter 3. He is the leader of the green aliens, a neutral tribe that has little interest in the other aliens' conflict until now. <br>
+                His beginning speech lists the crimes you have committed against his people, who have done nothing against either side of the war. However, he warns you to not mistake their peaceful lives as weak ones, before starting the fight. <br>
+                The Valley is an area full of nature and its people are highly skilled at commanding it and using it to their advantage. Fitting with this theme, the Green Tribe Leader uses a variety of attacks involving the plants and natural creatures surrounding the arena. <br>
+                When defeated, crystal flowers immediately bloom over his body after you take the soul crystal. 
+            </span>
+        </info-block>
+        <info-plate>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "heading"> Bosses </span>
+            <span slot = "text"> Check out the other bosses in my game! </span>
+            <a slot = "link" href = "../bosses.html">Go to Bosses</a>
+        </info-plate>
+    </body>
+</html>

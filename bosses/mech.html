@@ -1,0 +1,40 @@
+<!-- chapter 1 boss, a fused pile of broken robots -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Broken Mech</title>
+        <link rel = "stylesheet" href = "../style.css">
+        <script type = "module" src = "../info components.js" defer></script>
+        <script> 
+            if (localStorage.getItem("darkmode") === "active") {
+                document.documentElement.classList.add("darkmode")
+            }
+        </script>
+        <script type = "module" src = "../darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav-bar></nav-bar>
+        <info-block>
+            <span slot = "title">Broken Mech</span>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "image_description">The Broken Mech's boss room in game</span>
+            <span slot = "text">
+                Reminder that this is a boss which is not fully complete, and gameplay involving it will likely be updated and changed. <br>
+                The Broken Mech is the first boss you meet, and is also the most mysterious. At the start of the chapter, you are told your mission is to make your way to and subdue defective robots that have fallen outside of blue control. <br>
+                When asking the captain for more information about its background, he can only respond that he doesn't know either and has been given the same limited information as you by the higher ups. <br>
+                The boss is a fused pile of robot bodies, with multiple heads, torsos and arms forming a hulking, imposing figure. It has multiple types of attacks. The most simple is the sword swing, where it takes a swipe at you.
+                It can also protect itself by rapidly growing the crystals around its other arm to form a shield, and spitting out enemies while invulnerable. It can also fire its heads at you, which explode and deal massive damage. <br>
+                When it is below half health, it becomes stronger and gains a retaliation attack, swinging its sword and now also its shield at you after you get in a hit. <br>
+                This boss is pretty easy to figure out and dodge since it is fully stationary, but I believe it is a good introduction of bosses to the player.
+            </span>
+        </info-block>
+        <info-plate>
+            <img slot="image" src="../images/.png" alt="photo">
+            <span slot = "heading"> Bosses </span>
+            <span slot = "text"> Check out the other bosses in my game! </span>
+            <a slot = "link" href = "../bosses.html">Go to Bosses</a>
+        </info-plate>
+    </body>
+</html>
